@@ -290,3 +290,10 @@ body{font-variant-numeric:lining-nums}
  .hero .actions{justify-content:center}
  .hero{padding-top:32px}
 }
+@media(min-width:641px) and (max-width:900px){
+ .person.featured{grid-template-columns:260px minmax(0,1fr)}
+}
+@media(max-width:640px){
+ .person.featured{grid-template-columns:minmax(0,1fr)}
+ .person.featured .portrait{width:100%;min-height:0;aspect-ratio:1.15}
+}
